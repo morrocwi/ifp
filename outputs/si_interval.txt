@@ -1,0 +1,4 @@
+scale [m/s^2 per native unit]: 99/50 101/50
+error enclosure [m/s^2]: 0 4/25 m/s^2
+verdict at tolerance 3/10: PASS
+3 native units -> 297/50 303/50 m/s^2 CALIBRATION_INPUT

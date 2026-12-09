@@ -1,0 +1,10 @@
+include README.md LICENSE CITATION.cff CHANGELOG.md SECURITY.md CONTRIBUTING.md REUSE.toml Makefile .gitignore MANIFEST.sha256
+recursive-include LICENSES *.txt
+recursive-include tests *.py
+recursive-include coq *.v
+recursive-include examples *.py
+recursive-include scripts *.py
+recursive-include outputs *.txt *.json
+recursive-include docs *.md
+include requirements-dev.txt
+global-exclude *.vo *.vok *.vos *.glob *.aux *.pyc

@@ -1,0 +1,9 @@
+# Pinned development and test tools (the library itself has no runtime dependencies).
+# These are the versions the release was checked with, on Python 3.11.
+pytest==9.2.0
+hypothesis==6.170.34
+pytest-cov==7.1.0
+numpydoc==1.11.0
+mypy==2.4.1
+ruff==0.15.17
+mutmut==3.10.0

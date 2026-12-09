@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "If you use this research software, please cite it using this metadata."
+title: "IFP Scientific Library"
+type: software
+authors:
+  - family-names: Lahtee
+    given-names: Yaoharee
+    orcid: "https://orcid.org/0009-0005-3861-0626"
+version: "0.1.0"
+date-released: "2026-12-09"
+repository-code: "https://github.com/morrocwi/ifp"
+license: BSD-3-Clause
+abstract: >-
+  Exact rational computing with native units, reader identities and roles.
+  In the tests, mixing units or readers is refused (a tested finite
+  diagnostic, not a guarantee); floats are accepted only through a labelled
+  adapter. Not a physical or SI validation.

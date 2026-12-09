@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ifp-scientific-library"
+version = "0.1.0"
+description = "Exact rational computing with native units, readers and roles"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "BSD-3-Clause"
+license-files = ["LICENSE", "LICENSES/BSD-3-Clause.txt"]
+dependencies = []
+# PEP 621 author entries support name/email only. Author identifiers and
+# contact URLs are provided in project.urls and CITATION.cff, not an invalid
+# orcid key or an invented email address.
+authors = [{name = "Yaoharee Lahtee"}]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Operating System :: OS Independent",
+    "Typing :: Typed",
+]
+keywords = ["exact arithmetic", "rational", "units", "intervals"]
+
+[project.urls]
+"Author ORCID" = "https://orcid.org/0009-0005-3861-0626"
+"Author GitHub" = "https://github.com/morrocwi"
+Repository = "https://github.com/morrocwi/ifp"
+Documentation = "https://github.com/morrocwi/ifp/blob/v0.1.0/README.md"
+Issues = "https://github.com/morrocwi/ifp/issues"
+Security = "https://github.com/morrocwi/ifp/security"
+Changelog = "https://github.com/morrocwi/ifp/blob/v0.1.0/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "hypothesis>=6", "pytest-cov", "numpydoc", "mutmut"]
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.package-data]
+ifp = ["py.typed"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ifp", "ifp.*"]
+namespaces = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.mypy]
+strict = true
+files = ["src/ifp"]
+
+[tool.ruff.lint]
+# The code base keeps short one-line guards and the single-letter names L, I, H, N, C
+# for the SI base axes; those style rules are not enforced.
+ignore = ["E701", "E702", "E741"]
+
+[tool.coverage.run]
+branch = true
+source = ["ifp"]
+
+[tool.mutmut]
+source_paths = ["src/ifp/"]
+only_mutate = ["src/ifp/quantity.py", "src/ifp/units.py", "src/ifp/si.py", "src/ifp/dimensions.py", "src/ifp/idm_core.py"]
+# The two tests that run scripts/property_stats.py as a subprocess exercise a script,
+# not the mutated library modules, and that script cannot run inside the mutants tree
+# (it exits with code 2 there). They are deselected for mutation only; plain pytest
+# and `make test` still run them.
+pytest_add_cli_args = [
+    "-p", "no:cacheprovider",
+    "--deselect", "tests/test_docs_claims.py::test_the_stats_file_is_the_same_whatever_the_invalid_counts_or_the_seed",
+    "--deselect", "tests/test_docs_claims.py::test_the_stats_script_runs_as_a_program",
+]
+# The tests read documents and run scripts relative to the repository root; the
+# mutants tree must hold them too, so those tests run there instead of being skipped.
+also_copy = ["scripts/", "examples/","docs/", "outputs/", "coq/", "README.md", "CITATION.cff", "CHANGELOG.md", "Makefile",
+             "MANIFEST.sha256", "MANIFEST.in", "LICENSE", "LICENSES/", "REUSE.toml", "SECURITY.md", "CONTRIBUTING.md"]

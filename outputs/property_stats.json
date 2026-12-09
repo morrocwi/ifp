@@ -1,0 +1,348 @@
+{
+ "by_property": [
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_cone.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_prop_boundary_point"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_cone.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_prop_cone_matches_fraction_arithmetic"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_cone.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_prop_membership_iff_product_nonneg"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_cone.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_prop_reader_mismatch_always_raises"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_cone.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_prop_scaling"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_cone.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_prop_sign_symmetry"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_add_requires_equal_dimension_and_reader"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_bare_numbers_refused"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_calibration_provenance_survives_arithmetic"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_calibration_taint_through_product"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_clean_predictions_stay_predictions"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_clocks_never_mix"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_dim_closure_and_inverse"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_dim_mul_associative_commutative"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_dim_power_laws"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_eq_raises_exactly_when_add_raises_or_roles_differ"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_float_adapter_labels_and_propagates"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_floats_refused_in_exact_constructor"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_hull_is_smallest_enclosure"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_interval_ops_enclose_exact"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_interval_order_is_sound_or_hold"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_interval_power_encloses_exact"
+  },
+  {
+   "cases": 16,
+   "exhaustive": true,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "nothing left to do",
+   "test": "test_merge_roles_laws"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_mixed_dim_error_names_both_units"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_mul_dimension_and_value"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_no_nan_or_inf_in_results"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_nonfinite_refused"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_point_order_matches_fractions"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_pow_dimension_and_value"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_product_refuses_any_reader_mismatch"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_residual_refuses_calibration_input"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_result_carries_unit_exactness_provenance"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_round_outward_contains_and_respects_budget"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_same_dim_reader_add_is_exact"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_scale_convert_anchor_is_calibration"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_scale_convert_encloses"
+  },
+  {
+   "cases": 1000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=1000",
+   "test": "test_scale_convert_refuses_other_reader"
+  },
+  {
+   "cases": 729,
+   "exhaustive": true,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "nothing left to do",
+   "test": "test_unit_parse_format_roundtrip"
+  },
+  {
+   "cases": 10000,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_quantity_props.py",
+   "stopped_because": "settings.max_examples=10000",
+   "test": "test_unit_roundtrip_products_and_powers"
+  },
+  {
+   "cases": 200,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_signal.py",
+   "stopped_because": "settings.max_examples=200",
+   "test": "test_prop_analyze_never_wrong"
+  },
+  {
+   "cases": 300,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_signal.py",
+   "stopped_because": "settings.max_examples=300",
+   "test": "test_prop_bm_recovers_random_recurrence"
+  },
+  {
+   "cases": 300,
+   "exhaustive": false,
+   "failing": 0,
+   "file": "tests/test_signal.py",
+   "stopped_because": "settings.max_examples=300",
+   "test": "test_prop_verify_rejects_tampered"
+  }
+ ],
+ "cases_per_run": 245545,
+ "exhaustive_properties": [
+  "test_merge_roles_laws",
+  "test_unit_parse_format_roundtrip"
+ ],
+ "failing_cases": 0,
+ "properties": 42,
+ "source": "pytest --hypothesis-show-statistics"
+}

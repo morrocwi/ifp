@@ -1,0 +1,7 @@
+version = 1
+
+[[annotations]]
+path = [".gitignore", "*.md", "*.toml", "CITATION.cff", "Makefile", "MANIFEST.in", "requirements-dev.txt", "MANIFEST.sha256", "src/**", "tests/**", "coq/**", "examples/**", "scripts/**", "outputs/**", "docs/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Yaoharee Lahtee"
+SPDX-License-Identifier = "BSD-3-Clause"
